@@ -1,13 +1,21 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box
+}
+
 body{
+    font-family: 'Roboto', sans-serif;
     display:flex;
-    flex-direction: column;
-    font-family: ;
+    
 }
 
 .footer{
     display:flex;
     justify-content: center;
     align-items: center;
+    padding:38.53125px;
+    color:#F9FAF8;
 }
 
 .footer,.header{
@@ -30,14 +38,16 @@ body{
     color:#E5E7EB;
 }
 
-.call-to-action{
+.message-signup{
     background-color: #3882F6;
+    display: flex;
 }
 
 .image-heading{
     font-size:36px;
     color:#1F2937;
     font-weight:900;
+    text-align: center;
 }
 
 .quote-section{
@@ -45,5 +55,129 @@ body{
     font-size: 36px;
     color:#1F2937;
     font-weight: 300;
+    display: flex;
+    flex-direction: column;
+    padding:56.705357143px 256px;
+    
+}
+
+.header-navigation{
+    display: flex;
+    justify-content: space-between;
+}
+
+ul{
+    margin:0;
+    padding:0;
+    list-style: none;
+    display: flex;
+    color:#F9FAF8;
+    gap:16px;
+    
+}
+
+a{
+    text-decoration: none;
+    color:inherit;
+}
+
+.quote-message{
     font-style: italic;
+}
+
+.quote-author{
+    align-self: flex-end;
+    font-weight:900
+}
+
+.image-section,.message,.header,.hero-message,li,body{
+    display:flex;
+    flex-direction: column;
+}
+
+.hero-section{
+    padding-top: 96px;
+    padding-bottom: 96px;
+    display:flex;
+    gap:32px;
+}
+
+.header,.image-section,.quote-section,.call-to-action,.footer{
+    flex-grow:1;
+}
+
+.header{
+    padding:9px 160px;
+}
+
+.hero-message{
+    flex-shrink: 1;
+    gap:9px;
+}
+
+.button{
+    background-color:#3882F6;
+    padding:9px 36px;
+    color:#F9FAF8;
+    max-width: fit-content;
+    border-radius: 9px;
+    
+}
+
+.places{
+    border-radius: 9px;
+    border:3px solid #3882F6;
+}
+
+.images{
+    display:flex;
+    justify-content: center;
+    gap:24px;
+}
+
+.image-section{
+    gap:32px;
+    padding:65.75px 0;
+    
+}
+
+.image-message{
+    color:#1F2937;
+    font-weight: 300;
+    height:100px;
+    width:100px;
+}
+
+.text-below-image{
+    gap:4px;
+}
+
+.call-to-action{
+    display:flex;
+    justify-content: center;
+}
+
+.message-signup{
+    padding:38.53125px 77.0625px;
+    border-radius: 9px;
+    display:flex;
+    gap:115.59375px;
+    
+}
+
+.call-to-action{
+    padding:110.055714285px 0;
+}
+
+.dont-call{
+    color:#F9FAF8;
+    font-weight: 900;
+
+}
+.transport{
+    color:#E5E7EB;
+}
+
+.button-border{
+    border:1px solid #F9FAF8;
 }
